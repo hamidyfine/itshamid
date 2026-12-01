@@ -9,10 +9,10 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/mdx": "^8.0.3",
-    "@astrojs/sitemap": "^3.7.3",
-    "astro": "^7.3.5",
-    "shiki": "^4.3.1"
+    "@astrojs/mdx": "^8.1.2",
+    "@astrojs/sitemap": "^3.7.4",
+    "astro": "^7.4.13",
+    "shiki": "^4.5.0"
   },
   "engines": {
     "node": "24.x"
